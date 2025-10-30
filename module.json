@@ -1,0 +1,31 @@
+{
+  "id": "my-new-module",
+  "title": "Memories (Tabula Rasa)",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "packs": [
+    {
+      "name": "memories",
+      "label": "Memories",
+      "path": "packs/memories",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "memories-macros",
+      "label": "Memories - macros",
+      "path": "packs/memories-macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ]
+}
